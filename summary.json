@@ -6,7 +6,7 @@
   "categories": [
     {
       "name": "장보기",
-      "amount": 401380
+      "amount": 412360
     },
     {
       "name": "주거·생활",
@@ -29,16 +29,16 @@
       "amount": 41400
     },
     {
-      "name": "쇼핑",
-      "amount": 19980
-    },
-    {
       "name": "교통",
       "amount": 15100
     },
     {
       "name": "여행·기타",
       "amount": 13818
+    },
+    {
+      "name": "쇼핑",
+      "amount": 9000
     }
   ]
 }
