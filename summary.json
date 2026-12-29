@@ -1,12 +1,12 @@
 {
   "month": "2026.12",
-  "updated": "12.29 테스트",
+  "updated": "12.29 기준",
   "budget": 700000,
-  "spend": 1368288,
+  "spend": 1365288,
   "categories": [
     {
       "name": "장보기",
-      "amount": 415360
+      "amount": 412360
     },
     {
       "name": "주거·생활",
