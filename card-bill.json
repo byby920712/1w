@@ -3,7 +3,7 @@
   "usageMonth": "1월 청구 예정",
   "billMonth": "2027-01",
   "period": "12.01~12.31 이용분",
-  "total": 2409488,
+  "total": 2473168,
   "samsung": {
     "label": "삼성카드 (1/13)",
     "amount": 1594068,
@@ -17,16 +17,16 @@
   },
   "hyundai": {
     "label": "현대카드M (1/12)",
-    "amount": 815420,
-    "lumpSum": 585620,
+    "amount": 879100,
+    "lumpSum": 649300,
     "installment": 229800,
     "annualFee": 0,
     "prevAmount": 981390,
     "nextInstallment": 115000,
     "confirmedDate": "2026-12-29",
-    "unsettled": 63680
+    "unsettled": 0
   },
-  "note": "공식 예정액+12/29 삼성 반영 · 현대 미매입 6.4만 별도",
+  "note": "공식 예정액+12/29 삼성·현대 반영",
   "history": [
     {
       "month": "10월",
@@ -46,7 +46,7 @@
     {
       "month": "1월",
       "samsung": 1594068,
-      "hyundai": 815420
+      "hyundai": 879100
     }
   ]
 }
