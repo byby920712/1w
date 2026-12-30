@@ -1,0 +1,28 @@
+{
+  "billingMonth": "2027.01",
+  "usageMonth": "2026.12",
+  "updated": "12.30 기준",
+  "note": "할부 회차분할 반영 · 12/29~31 미대조",
+  "total": 2326178,
+  "samsung": {
+    "label": "삼성 (부부)",
+    "amount": 1519018,
+    "varAmount": 1365288,
+    "fixedAmount": 153730,
+    "prevAmount": 3003720,
+    "nextInstallment": 0
+  },
+  "hyundai": {
+    "label": "현대M (개인)",
+    "amount": 807160,
+    "varAmount": 799270,
+    "fixedAmount": 7890,
+    "prevAmount": 812470,
+    "nextInstallment": 115050
+  },
+  "history": [
+    { "month": "10월", "samsung": 2140918, "hyundai": 702886 },
+    { "month": "11월", "samsung": 3003720, "hyundai": 812470 },
+    { "month": "12월", "samsung": 1519018, "hyundai": 807160 }
+  ]
+}
