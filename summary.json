@@ -1,16 +1,16 @@
 {
   "month": "2026.12",
-  "updated": "12.30 기준",
+  "updated": "12.31 기준",
   "budget": 700000,
-  "spend": 1422658,
+  "spend": 1530708,
   "categories": [
     {
       "name": "장보기",
-      "amount": 412360
+      "amount": 484800
     },
     {
       "name": "주거·생활",
-      "amount": 374180
+      "amount": 382990
     },
     {
       "name": "외식·배달",
@@ -29,12 +29,12 @@
       "amount": 55800
     },
     {
-      "name": "교통",
-      "amount": 15100
+      "name": "쇼핑",
+      "amount": 40700
     },
     {
-      "name": "쇼핑",
-      "amount": 13900
+      "name": "교통",
+      "amount": 15100
     },
     {
       "name": "여행·기타",
