@@ -1,38 +1,33 @@
 {
-  "updated": "12.31 기준",
-  "usageMonth": "1월 청구 예정",
-  "billMonth": "2027-01",
-  "period": "12.01~12.31 이용분",
-  "total": 2593618,
+  "updated": "01.01 기준",
+  "usageMonth": "2월 청구 예정",
+  "billMonth": "2027-02",
+  "period": "01.01~01.31 이용분",
+  "total": 115000,
   "samsung": {
-    "label": "삼성카드 (1/13)",
-    "amount": 1702118,
-    "lumpSum": 1623618,
-    "installment": 78500,
+    "label": "삼성카드 (2/13)",
+    "amount": 0,
+    "lumpSum": 0,
+    "installment": 0,
     "annualFee": 0,
-    "prevAmount": 3018990,
+    "prevAmount": 1702118,
     "nextInstallment": 0,
-    "confirmedDate": "2027-01-03",
+    "confirmedDate": "",
     "unsettled": 0
   },
   "hyundai": {
-    "label": "현대카드M (1/12)",
-    "amount": 891500,
-    "lumpSum": 661700,
-    "installment": 229800,
+    "label": "현대카드M (2/12)",
+    "amount": 115000,
+    "lumpSum": 0,
+    "installment": 115000,
     "annualFee": 0,
-    "prevAmount": 981390,
-    "nextInstallment": 115000,
-    "confirmedDate": "2026-12-29",
+    "prevAmount": 891500,
+    "nextInstallment": 0,
+    "confirmedDate": "",
     "unsettled": 0
   },
-  "note": "공식 예정액+12/30 삼성·현대 반영",
+  "note": "1일 리셋 · 현대 할부 11.5만 이월",
   "history": [
-    {
-      "month": "10월",
-      "samsung": 2328588,
-      "hyundai": 222170
-    },
     {
       "month": "11월",
       "samsung": 2148858,
@@ -47,6 +42,11 @@
       "month": "1월",
       "samsung": 1702118,
       "hyundai": 891500
+    },
+    {
+      "month": "2월",
+      "samsung": 0,
+      "hyundai": 115000
     }
   ]
 }
